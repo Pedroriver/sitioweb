@@ -28,7 +28,7 @@ const PAGINAS = [
   { titulo: "Lafargue, El derecho a la pereza — resumen", descripcion: "Resumen de El derecho a la pereza, de Paul Lafargue.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/derechopereza" },
   { titulo: "Federico Engels — El papel del trabajo en la transformación del mono en hombre", descripcion: "Resumen de El papel del trabajo en la transformación del mono en hombre.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/transformacion" },
   { titulo: "Fernando Narváez — Ensayos", descripcion: "Dieciséis ensayos sobre familia, feminismo, fascismo y otros temas.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/narvaez" },
-  { titulo: "Quiz Engels — 10 preguntas", descripcion: "Pon a prueba lo aprendido con 10 preguntas sobre Engels.", categoria: "Estudio y lectura", enlace: "/space/quiz-engels-10-preguntas" },
+  { titulo: "silvia frederic - Caliban y la bruja", descripcion: "resumen sobre la caceria de brujas", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/caliban" },
 
   // ----- Juegos -----
   { titulo: "Ajedrez", descripcion: "aprende jugadas de libros.", categoria: "Juegos", enlace: "https://pedroriver.github.io/ajedrez" },
