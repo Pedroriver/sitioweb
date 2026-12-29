@@ -20,8 +20,8 @@
 
 const PAGINAS = [
   // ----- Estudio y lectura -----
-  { titulo: "El origen de la familia y la propiedad privada", descripcion: "Resumen de Engels sobre la familia, la propiedad privada y el Estado.", categoria: "Estudio y lectura", enlace: "http://" },
-  { titulo: "Principios de marxismo", descripcion: "Las ideas fundamentales del marxismo explicadas paso a paso.", categoria: "Estudio y lectura", enlace: "https:pedroriver.github.io/marxismo1" },
+  { titulo: "El origen de la familia y la propiedad privada", descripcion: "Resumen de Engels sobre la familia, la propiedad privada y el Estado.", categoria: "Estudio y lectura", enlace: "http://pedroriver.github.io/origenfamilia" },
+  { titulo: "Principios de marxismo", descripcion: "Las ideas fundamentales del marxismo explicadas paso a paso.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/marxismo1" },
   { titulo: "El sentido de la vida", descripcion: "Reflexiones sobre el sentido de la vida.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/sentido" },
   { titulo: "Rosental, introducción y capítulos I y II — resumen", descripcion: "Resumen de la introducción y los capítulos I y II de Rosental.", categoria: "Estudio y lectura", enlace: "https:pedroriver.github.io/rosental" },
   { titulo: "Echeverría, lecciones I y II — resumen", descripcion: "Resumen de las lecciones I y II de Definición de la cultura, de Bolívar Echeverría.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/echeverria" },
