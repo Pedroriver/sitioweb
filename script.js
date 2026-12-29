@@ -32,7 +32,7 @@ const PAGINAS = [
 
   // ----- Juegos -----
   { titulo: "Ajedrez", descripcion: "aprende jugadas de libros.", categoria: "Juegos", enlace: "https://pedroriver.github.io/ajedrez" },
-  { titulo: "Juego de pelea", descripcion: "Pelea contra tu rival y gana el combate.", categoria: "Juegos", enlace: "/space/juego-de-pelea" },
+  { titulo: "Pacman", descripcion: "pacman y calamar.", categoria: "Juegos", enlace: "https:pedroriver.github.io/pacman" },
   { titulo: "Juego de carreras", descripcion: "Corre, esquiva y llega primero a la meta.", categoria: "Juegos", enlace: "/space/juego-de-carreras" },
   { titulo: "Juego de caza", descripcion: "Apunta bien y caza en este juego de puntería.", categoria: "Juegos", enlace: "/space/juego-de-caza" },
 
