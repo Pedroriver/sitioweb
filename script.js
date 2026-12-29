@@ -30,8 +30,9 @@ const PAGINAS = [
   { titulo: "Fernando Narváez — Ensayos", descripcion: "Dieciséis ensayos sobre familia, feminismo, fascismo y otros temas.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/narvaez" },
   { titulo: "silvia frederic - Caliban y la bruja", descripcion: "resumen sobre la caceria de brujas", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/caliban" },
    { titulo: "martha haneken - principios elementales de materialismo historico", descripcion: "resumen sobre materialismo", categoria: "Estudio y lectura", enlace: "http://pedroriver.github.io/haneker" },
+  { titulo: "mclellan- jovenes hegelianos", descripcion: "resumen sobre libro", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/hegelianos" },
   
-   // ----- Juegos -----
+     // ----- Juegos -----
   { titulo: "Ajedrez", descripcion: "aprende jugadas de libros.", categoria: "Juegos", enlace: "https://pedroriver.github.io/ajedrez" },
   { titulo: "Pacman", descripcion: "pacman y calamar.", categoria: "Juegos", enlace: "https://pedroriver.github.io/pacman" },
   { titulo: "Juego de carreras", descripcion: "Corre, esquiva y llega primero a la meta.", categoria: "Juegos", enlace: "/space/juego-de-carreras" },
