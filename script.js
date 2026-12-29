@@ -29,7 +29,7 @@ const PAGINAS = [
   { titulo: "Federico Engels — El papel del trabajo en la transformación del mono en hombre", descripcion: "Resumen de El papel del trabajo en la transformación del mono en hombre.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/transformacion" },
   { titulo: "Fernando Narváez — Ensayos", descripcion: "Dieciséis ensayos sobre familia, feminismo, fascismo y otros temas.", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/narvaez" },
   { titulo: "silvia frederic - Caliban y la bruja", descripcion: "resumen sobre la caceria de brujas", categoria: "Estudio y lectura", enlace: "https://pedroriver.github.io/caliban" },
-   { titulo: "martha haneken - principios elementales de materialismo historico", descripcion: "resumen sobre materialismo", categoria: "Estudio y lectura", enlace: "http://pedroriver.github.io/haneker"
+   { titulo: "martha haneken - principios elementales de materialismo historico", descripcion: "resumen sobre materialismo", categoria: "Estudio y lectura", enlace: "http://pedroriver.github.io/haneker" },
   
    // ----- Juegos -----
   { titulo: "Ajedrez", descripcion: "aprende jugadas de libros.", categoria: "Juegos", enlace: "https://pedroriver.github.io/ajedrez" },
