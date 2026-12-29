@@ -1,0 +1,50 @@
+MI SITIO WEB — CÓDIGO SEPARADO
+==============================
+
+Qué es esto
+-----------
+Tu sitio web principal en tres archivos:
+  index.html  -> la estructura de la página
+  estilo.css  -> los colores y el diseño
+  script.js   -> la lista de tus páginas y el funcionamiento
+
+Cómo usarlo
+-----------
+1. Deja los tres archivos juntos en una misma carpeta, sin cambiarles el nombre.
+2. Abre index.html con doble clic.
+3. Para editar, abre los archivos con Bloc de notas o Visual Studio Code,
+   guarda y actualiza el navegador con F5. Si algo se rompe, Ctrl+Z deshace.
+
+DÓNDE VA CADA ENLACE (lo más importante)
+---------------------------------------
+Todas las tarjetas salen de UNA sola lista llamada PAGINAS, que está al
+principio de script.js (empieza en la línea 21 de ese archivo).
+Cada página es UNA línea con titulo, descripcion, categoria y enlace.
+
+Para agregar una página nueva:
+1. Abre script.js y busca la lista PAGINAS (línea 21).
+2. Copia una línea completa, desde { hasta }, y pégala debajo de la
+   última, antes del ]; final.
+3. Cambia el titulo, la descripcion, la categoria y el enlace.
+   Guarda y actualiza con F5: la tarjeta aparece sola.
+
+Ejemplo de una línea nueva:
+  { titulo: "Mi página nueva", descripcion: "De qué trata.", categoria: "Juegos", enlace: "https://ejemplo.com/mi-pagina" },
+
+La categoria debe escribirse igual que en el menú:
+  "Estudio y lectura", "Juegos", "Mis herramientas",
+  "Diarios y personal" o "Mis páginas publicadas".
+
+OJO CON LOS ENLACES
+-------------------
+Los enlaces que empiezan con /space/... abren tus páginas aquí en Muse.
+Si un día publicas este sitio en internet (por ejemplo en GitHub Pages),
+cambia cada enlace /space/... por el enlace publicado de esa página,
+como los dos de "Mis páginas publicadas".
+
+Otras ediciones rápidas
+-----------------------
+- Título de la pestaña: index.html, línea 7.
+- Color de fondo: estilo.css, línea 8 (--fondo).
+- Rojo principal: estilo.css, línea 13 (--rojo).
+  Los demás colores están junto a esos, al principio de estilo.css.

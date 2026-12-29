@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mi sitio web: todas mis páginas en un solo lugar. Estudio y lectura, juegos, herramientas, diarios y páginas publicadas.">
+  <title>Mi sitio web — Pyter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ===== Portada ===== -->
+  <header class="portada">
+    <div class="contenedor">
+      <p class="saludo">Hola, soy Pyter</p>
+      <h1>Mi sitio web</h1>
+      <p class="bajada">Todas mis páginas en un solo lugar: lo que estudio y leo, mis juegos, mis herramientas, mis diarios y mis páginas publicadas.</p>
+      <div class="portada-acciones">
+        <div class="buscador-caja">
+          <input type="search" id="buscador" placeholder="Buscar una página…" aria-label="Buscar una página">
+        </div>
+        <button type="button" id="boton-tema" aria-pressed="false">☾ Modo oscuro</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Menú por categorías ===== -->
+  <nav class="menu" aria-label="Categorías de páginas">
+    <div class="contenedor" id="menu-categorias"></div>
+  </nav>
+
+  <main class="contenedor">
+    <!-- ===== Tarjetas (se generan solas desde la lista PAGINAS de script.js) ===== -->
+    <section id="paginas" aria-label="Mis páginas">
+      <p id="conteo"></p>
+      <div class="rejilla" id="rejilla"></div>
+      <p id="sin-resultados" hidden>No encontré páginas con esa búsqueda. Prueba con otra palabra o toca «Inicio».</p>
+    </section>
+
+    <!-- ===== Cómo agregar una página ===== -->
+    <section class="seccion" id="guia">
+      <h2>Cómo agregar una página nueva</h2>
+      <p>No tienes que tocar el HTML ni el CSS. Todas las tarjetas salen de <strong>una sola lista</strong> que está al principio de <code>script.js</code> y se llama <code>PAGINAS</code> (empieza en la línea 21 de ese archivo). Cada página es <strong>una línea</strong>:</p>
+      <ol class="pasos">
+        <li>Abre <code>script.js</code> con Bloc de notas o Visual Studio Code y busca la lista <code>PAGINAS</code> (línea 21).</li>
+        <li>Copia una línea completa, desde <code>{</code> hasta <code>},</code>, y pégala debajo de la última, antes del <code>];</code> final.</li>
+        <li>Cambia el <code>titulo</code>, la <code>descripcion</code>, la <code>categoria</code> y el <code>enlace</code> por los de tu página nueva. Guarda y actualiza con F5: la tarjeta aparece sola.</li>
+      </ol>
+      <p>Ejemplo de una línea nueva:</p>
+      <pre class="ejemplo"><code>{ titulo: "Mi página nueva", descripcion: "De qué trata.", categoria: "Juegos", enlace: "https://ejemplo.com/mi-pagina" },</code></pre>
+      <p>La categoría debe escribirse igual que en el menú: <code>Estudio y lectura</code>, <code>Juegos</code>, <code>Mis herramientas</code>, <code>Diarios y personal</code> o <code>Mis páginas publicadas</code>.</p>
+      <div class="aviso">
+        <p><strong>Ojo con los enlaces:</strong> los que empiezan con <code>/space/…</code> abren tus páginas aquí en Muse. Si un día publicas este sitio en internet (por ejemplo en GitHub Pages), cambia cada enlace <code>/space/…</code> por el enlace publicado de esa página, como los dos de «Mis páginas publicadas».</p>
+      </div>
+      <p>Otras cosas que puedes cambiar: el título de la pestaña está en <code>index.html</code> línea 7, y los colores están al principio de <code>estilo.css</code>: el fondo en la línea 8 (<code>--fondo</code>) y el rojo principal en la línea 13 (<code>--rojo</code>).</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p>© <span id="anio"></span> Pyter · Mi sitio web</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
